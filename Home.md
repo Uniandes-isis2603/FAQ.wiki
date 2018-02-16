@@ -1,3 +1,3 @@
 Welcome to the FAQ wiki!
 
-* [Errores API-REST](Errores_API-REST)
+* [Errores API REST](Errores_API_REST)
