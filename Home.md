@@ -1,7 +1,8 @@
 Welcome to the FAQ wiki!
 
-|**Error**| Al ejecutar un servicio de un recurso en glassfish obtengo "A message body writer for Java class java.util.ArrayList, and Java type class java.util.ArrayList, and MIME media type text/xml was not found"|
+|**Error**| Al ejecutar un servicio de un recurso, en glassfish obtengo:|
 |--- |--- |
+| | "A message body writer for Java class java.util.ArrayList, and Java type class java.util.ArrayList, and MIME media type text/xml was not found"|
 ||1. Todas las clases (incluyendo las abstractas) DTO y DetailDTO deben tener un constructor sin parámetros (no importan que tengan otros constructores) y que invoque super()| 
 ||2. Los tipos de los atributos deben ser serializables:
 || Long y no long|
