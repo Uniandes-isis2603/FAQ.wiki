@@ -6,4 +6,4 @@ Welcome to the FAQ wiki!
 
 ## Listas de Chequeo
 
-[Lista de Chequeo de la Implementación Servicios Rest](Lista_de_Chequeo_de_la_Implementación_Servicios_Rest)
+* [Lista de Chequeo de la Implementación Servicios Rest](Lista_de_Chequeo_de_la_Implementación_Servicios_Rest)
