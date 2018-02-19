@@ -3,8 +3,8 @@
 
 |  Elemento por revisar|   Descripción   |  Comentario |
 :--------------------|:------------|:--------|
-| **Cada Clase entidad XYZEntity debe:**| Heredar de BaseENtity o declarar el atributo `@Id Long id;` con su set, get y un método equals.| |
-| **Cada Clase entidad XYZPersistence debe:**| | |
+| **Cada Clase entidad XYZEntity debe:**| Heredar de BaseEntity o declarar el atributo `@Id Long id;` con su set, get y un método equals.| |
+| **Cada Clase  XYZPersistence debe:**| | |
 | - Estar anotada con `@Stateless` | Para indicar que es un EJB de sesión sin estado | | 
 | - Declarar un EntityManager| Ejemplo: `private EntityManager em;` | |
 | |- El EntityManager debe estar anotado con `@PersistenceUnit( unitName = "_nombredelaunidaddepersistencia_")` |
